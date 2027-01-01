@@ -1,0 +1,1 @@
+Extrahiere den gesamten Inhalt dieses gescannten Dokuments exakt und strukturiert als sauberes Markdown (Überschriften, Tabellen, Vertragsdaten, Beträge, Fristen, Kleingedrucktes). Nichts weglassen oder dazuerfinden.
